@@ -1,4 +1,4 @@
-# Merkezi e-Reçete
+# E-Reçete
 
 ## Kurulum
 
