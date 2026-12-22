@@ -1,7 +1,5 @@
 # Merkezi e-Reçete
 
-Bu PoC, hastanelerin gönderdiği reçeteleri tek merkezde kaydeder ve her reçeteye bir ID verir. Hastane sistemini Swagger UI üzerinden simüle edebilirsiniz. Gerçek bir sağlık sistemine bağlantı yoktur. Yalnızca kurgu veri kullanın.
-
 ## Kurulum
 
 JDK 17 kurulu olmalı ve `JAVA_HOME` JDK klasörünü göstermeli. Maven Wrapper ilk çalıştırmada Maven ve bağımlılıkları indirir.
