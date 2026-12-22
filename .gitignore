@@ -1,0 +1,13 @@
+/target/
+/data/
+/.m2/
+.env*
+*.jks
+*.pem
+*.key
+*.p12
+application-local.*
+*.log
+/AGENTS.md
+/.agents/
+/.idea/

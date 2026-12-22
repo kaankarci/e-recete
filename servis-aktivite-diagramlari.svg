@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="9562" viewBox="0 0 1600 9562" role="img" aria-labelledby="title desc">
+<title id="title">E-reçete servislerinin karar akışları</title>
+<desc id="desc">Oluşturma, detay, hasta arama, güncelleme, iptal ve işlem kaydı. Her kararın Evet ve Hayır yolları ayrı oklarla gösterilir.</desc>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#314f65"/></marker></defs>
+<rect width="100%" height="100%" fill="#e7eef5"/>
+<g font-family="Arial,sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#13314a">
+<text x="800" y="54" font-size="36">E-reçete · Karar akışları</text>
+<text x="800" y="105">Oval · Başlangıç veya sonuç     |     Dikdörtgen · İş adımı     |     Baklava dilimi · Karar     |     Silindir · Veritabanı</text>
+<g transform="translate(0 136)"><title>Reçete oluşturma</title><rect x="15" y="8" width="1570" height="1586" rx="20" fill="#fff"/><text x="60" y="62" text-anchor="start" font-size="33">01   Reçete oluşturma</text><text x="1540" y="60" text-anchor="end" fill="#166582">createPrescription</text>
+<path d="M800 224V314" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M800 422V485" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M612 554H400V671" fill="none" stroke="#00685f" stroke-width="3" marker-end="url(#tip)"/>
+<text x="354" y="541" fill="#00685f">Evet</text>
+<path d="M212 740H200V884" fill="none" stroke="#00685f" stroke-width="3" marker-end="url(#tip)"/>
+<text x="154" y="727" fill="#00685f">Evet</text>
+<path d="M588 740H600V884" fill="none" stroke="#9c4320" stroke-width="3" marker-end="url(#tip)"/>
+<text x="646" y="727" fill="#9c4320">Hayır</text>
+<path d="M988 554H1200V696" fill="none" stroke="#9c4320" stroke-width="3" marker-end="url(#tip)"/>
+<text x="1246" y="541" fill="#9c4320">Hayır</text>
+<path d="M1200 784V872" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M1200 980V1068" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M1200 1156V1244" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M1200 1352V1442" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<g transform="translate(800 182)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#d8f5ec" stroke="#087568"/></g><text y="8" font-size="22">POST /api/prescriptions</text></g>
+<g transform="translate(800 368)"><g stroke-width="2.5"><path d="M-176 -36a176 18 0 1 1 352 0v72a176 18 0 0 1 -352 0ZM-176 -36a176 18 0 0 0 352 0" fill="#e5f0ff" stroke="#3971af"/></g><text y="4" font-size="22">Hastane kodu ve harici</text><text y="30" font-size="22">reçete ID’siyle ara</text></g>
+<g transform="translate(800 554)"><g stroke-width="2.5"><path d="M0 -69L188 0 0 69 -188 0Z" fill="#fff2cb" stroke="#bd8415"/></g><text y="8" font-size="20">Kayıt var mı?</text></g>
+<g transform="translate(400 740)"><g stroke-width="2.5"><path d="M0 -69L188 0 0 69 -188 0Z" fill="#fff2cb" stroke="#bd8415"/></g><text y="8" font-size="20">İçerik eşdeğer mi?</text></g>
+<g transform="translate(200 926)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#d8f5ec" stroke="#087568"/></g><text y="8" font-size="22">200 · Aynı ID</text></g>
+<g transform="translate(600 926)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#ffeae4" stroke="#b34520"/></g><text y="-5" font-size="22">409 · İçerik farklı</text><text y="21" font-size="22">10000</text></g>
+<g transform="translate(1200 740)"><g stroke-width="2.5"><rect x="-176" y="-44" width="352" height="88" fill="#eff4fa" stroke="#5b748d"/></g><text y="8" font-size="22">Reçeteyi oluştur</text></g>
+<g transform="translate(1200 926)"><g stroke-width="2.5"><path d="M-176 -36a176 18 0 1 1 352 0v72a176 18 0 0 1 -352 0ZM-176 -36a176 18 0 0 0 352 0" fill="#e5f0ff" stroke="#3971af"/></g><text y="14" font-size="21">Hastayı bul veya oluştur</text></g>
+<g transform="translate(1200 1112)"><g stroke-width="2.5"><rect x="-176" y="-44" width="352" height="88" fill="#eff4fa" stroke="#5b748d"/></g><text y="8" font-size="22">İlaçları reçeteye bağla</text></g>
+<g transform="translate(1200 1298)"><g stroke-width="2.5"><path d="M-176 -36a176 18 0 1 1 352 0v72a176 18 0 0 1 -352 0ZM-176 -36a176 18 0 0 0 352 0" fill="#e5f0ff" stroke="#3971af"/></g><text y="4" font-size="22">Reçete ve ilaçları kaydet</text><text y="30" font-size="22">İşlemi tamamla</text></g>
+<g transform="translate(1200 1484)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#d8f5ec" stroke="#087568"/></g><text y="8" font-size="22">201 · Yeni ID</text></g>
+</g>
+<g transform="translate(0 1738)"><title>Reçete detayı</title><rect x="15" y="8" width="1570" height="1028" rx="20" fill="#fff"/><text x="60" y="62" text-anchor="start" font-size="33">02   Reçete detayı</text><text x="1540" y="60" text-anchor="end" fill="#166582">findPrescriptionById</text>
+<path d="M800 224V314" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M800 422V485" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M612 554H400V696" fill="none" stroke="#00685f" stroke-width="3" marker-end="url(#tip)"/>
+<text x="354" y="541" fill="#00685f">Evet</text>
+<path d="M400 784V884" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M988 554H1200V698" fill="none" stroke="#9c4320" stroke-width="3" marker-end="url(#tip)"/>
+<text x="1246" y="541" fill="#9c4320">Hayır</text>
+<g transform="translate(800 182)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#d8f5ec" stroke="#087568"/></g><text y="8" font-size="22">GET /api/prescriptions/{id}</text></g>
+<g transform="translate(800 368)"><g stroke-width="2.5"><path d="M-176 -36a176 18 0 1 1 352 0v72a176 18 0 0 1 -352 0ZM-176 -36a176 18 0 0 0 352 0" fill="#e5f0ff" stroke="#3971af"/></g><text y="4" font-size="22">ID ve ACTIVE ile ara</text><text y="30" font-size="22">İlaçları birlikte yükle</text></g>
+<g transform="translate(800 554)"><g stroke-width="2.5"><path d="M0 -69L188 0 0 69 -188 0Z" fill="#fff2cb" stroke="#bd8415"/></g><text y="8" font-size="20">Kayıt bulundu mu?</text></g>
+<g transform="translate(400 740)"><g stroke-width="2.5"><rect x="-176" y="-44" width="352" height="88" fill="#eff4fa" stroke="#5b748d"/></g><text y="-5" font-size="21">Reçeteyi Response DTO'ya</text><text y="21" font-size="21">dönüştür (MapStruct)</text></g>
+<g transform="translate(400 926)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#d8f5ec" stroke="#087568"/></g><text y="8" font-size="22">200 · Reçete ve ilaçlar</text></g>
+<g transform="translate(1200 740)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#ffeae4" stroke="#b34520"/></g><text y="-5" font-size="22">404 · Yok veya iptal</text><text y="21" font-size="22">10001</text></g>
+</g>
+<g transform="translate(0 2782)"><title>Hasta ilaç sorgusu</title><rect x="15" y="8" width="1570" height="1400" rx="20" fill="#fff"/><text x="60" y="62" text-anchor="start" font-size="33">03   Hasta ilaç sorgusu</text><text x="1540" y="60" text-anchor="end" fill="#166582">findMedicationsByPatientIdentityNumber</text>
+<path d="M800 224V314" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M800 422V485" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M612 554H600V686" fill="none" stroke="#00685f" stroke-width="3" marker-end="url(#tip)"/>
+<text x="554" y="541" fill="#00685f">Evet</text>
+<path d="M600 794V857" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M412 926H400V1068" fill="none" stroke="#00685f" stroke-width="3" marker-end="url(#tip)"/>
+<text x="354" y="913" fill="#00685f">Evet</text>
+<path d="M400 1156V1256" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M788 926H1000V1070" fill="none" stroke="#9c4320" stroke-width="3" marker-end="url(#tip)"/>
+<text x="1046" y="913" fill="#9c4320">Hayır</text>
+<path d="M988 554H1200V698" fill="none" stroke="#9c4320" stroke-width="3" marker-end="url(#tip)"/>
+<text x="1246" y="541" fill="#9c4320">Hayır</text>
+<g transform="translate(800 182)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#d8f5ec" stroke="#087568"/></g><text y="-5" font-size="22">POST /api/patients/</text><text y="21" font-size="22">medications/search</text></g>
+<g transform="translate(800 368)"><g stroke-width="2.5"><path d="M-176 -36a176 18 0 1 1 352 0v72a176 18 0 0 1 -352 0ZM-176 -36a176 18 0 0 0 352 0" fill="#e5f0ff" stroke="#3971af"/></g><text y="4" font-size="22">Kimlik numarasıyla</text><text y="30" font-size="22">hastayı ara</text></g>
+<g transform="translate(800 554)"><g stroke-width="2.5"><path d="M0 -69L188 0 0 69 -188 0Z" fill="#fff2cb" stroke="#bd8415"/></g><text y="8" font-size="20">Hasta var mı?</text></g>
+<g transform="translate(600 740)"><g stroke-width="2.5"><path d="M-176 -36a176 18 0 1 1 352 0v72a176 18 0 0 1 -352 0ZM-176 -36a176 18 0 0 0 352 0" fill="#e5f0ff" stroke="#3971af"/></g><text y="4" font-size="22">ACTIVE reçeteleri ve</text><text y="30" font-size="22">ilaçları birlikte getir</text></g>
+<g transform="translate(600 926)"><g stroke-width="2.5"><path d="M0 -69L188 0 0 69 -188 0Z" fill="#fff2cb" stroke="#bd8415"/></g><text y="8" font-size="20">Aktif reçete var mı?</text></g>
+<g transform="translate(400 1112)"><g stroke-width="2.5"><rect x="-176" y="-44" width="352" height="88" fill="#eff4fa" stroke="#5b748d"/></g><text y="-5" font-size="22">İlaçları reçeteye göre</text><text y="21" font-size="22">grupla</text></g>
+<g transform="translate(400 1298)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#d8f5ec" stroke="#087568"/></g><text y="8" font-size="22">200 · Reçete grupları</text></g>
+<g transform="translate(1000 1112)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#ffeae4" stroke="#b34520"/></g><text y="-5" font-size="21">404 · Aktif reçete yok</text><text y="21" font-size="21">10009</text></g>
+<g transform="translate(1200 740)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#ffeae4" stroke="#b34520"/></g><text y="-5" font-size="22">404 · Hasta yok</text><text y="21" font-size="22">10007</text></g>
+</g>
+<g transform="translate(0 4198)"><title>Reçete güncelleme</title><rect x="15" y="8" width="1570" height="1772" rx="20" fill="#fff"/><text x="60" y="62" text-anchor="start" font-size="33">04   Reçete güncelleme</text><text x="1540" y="60" text-anchor="end" fill="#166582">updatePrescription</text>
+<path d="M800 224V314" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M800 422V485" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M612 554H400V696" fill="none" stroke="#00685f" stroke-width="3" marker-end="url(#tip)"/>
+<text x="354" y="541" fill="#00685f">Evet</text>
+<path d="M400 784V857" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M212 926H200V1068" fill="none" stroke="#00685f" stroke-width="3" marker-end="url(#tip)"/>
+<text x="154" y="913" fill="#00685f">Evet</text>
+<path d="M588 926H600V1068" fill="none" stroke="#9c4320" stroke-width="3" marker-end="url(#tip)"/>
+<text x="646" y="913" fill="#9c4320">Hayır</text>
+<path d="M200 1156V1298H224" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M600 1156V1298H576" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M400 1352V1415" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M212 1484H200V1628" fill="none" stroke="#00685f" stroke-width="3" marker-end="url(#tip)"/>
+<text x="154" y="1471" fill="#00685f">Evet</text>
+<path d="M588 1484H600V1628" fill="none" stroke="#9c4320" stroke-width="3" marker-end="url(#tip)"/>
+<text x="646" y="1471" fill="#9c4320">Hayır</text>
+<path d="M988 554H1200V686" fill="none" stroke="#9c4320" stroke-width="3" marker-end="url(#tip)"/>
+<text x="1246" y="541" fill="#9c4320">Hayır</text>
+<path d="M1200 794V857" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M1012 926H1000V1070" fill="none" stroke="#00685f" stroke-width="3" marker-end="url(#tip)"/>
+<text x="954" y="913" fill="#00685f">Evet</text>
+<path d="M1388 926H1400V1070" fill="none" stroke="#9c4320" stroke-width="3" marker-end="url(#tip)"/>
+<text x="1446" y="913" fill="#9c4320">Hayır</text>
+<g transform="translate(800 182)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#d8f5ec" stroke="#087568"/></g><text y="8" font-size="22">PUT /api/prescriptions/{id}</text></g>
+<g transform="translate(800 368)"><g stroke-width="2.5"><path d="M-176 -36a176 18 0 1 1 352 0v72a176 18 0 0 1 -352 0ZM-176 -36a176 18 0 0 0 352 0" fill="#e5f0ff" stroke="#3971af"/></g><text y="4" font-size="22">ID ve ACTIVE ile ara</text><text y="30" font-size="22">İlaçları birlikte yükle</text></g>
+<g transform="translate(800 554)"><g stroke-width="2.5"><path d="M0 -69L188 0 0 69 -188 0Z" fill="#fff2cb" stroke="#bd8415"/></g><text y="8" font-size="20">Aktif kayıt var mı?</text></g>
+<g transform="translate(400 740)"><g stroke-width="2.5"><rect x="-176" y="-44" width="352" height="88" fill="#eff4fa" stroke="#5b748d"/></g><text y="-5" font-size="22">Yalnız null olmayan doktor</text><text y="21" font-size="22">ve tarih alanlarını güncelle</text></g>
+<g transform="translate(400 926)"><g stroke-width="2.5"><path d="M0 -69L188 0 0 69 -188 0Z" fill="#fff2cb" stroke="#bd8415"/></g><text y="-5" font-size="18">Request'te yeni ilaç</text><text y="21" font-size="18">listesi var mı?</text></g>
+<g transform="translate(200 1112)"><g stroke-width="2.5"><rect x="-176" y="-44" width="352" height="88" fill="#eff4fa" stroke="#5b748d"/></g><text y="-5" font-size="16" textLength="312" lengthAdjust="spacingAndGlyphs">OPTIMISTIC_FORCE_INCREMENT</text><text y="21" font-size="21">Listeyi değiştir</text></g>
+<g transform="translate(600 1112)"><g stroke-width="2.5"><rect x="-176" y="-44" width="352" height="88" fill="#eff4fa" stroke="#5b748d"/></g><text y="8" font-size="22">İlaçları koru</text></g>
+<g transform="translate(400 1298)"><g stroke-width="2.5"><path d="M-176 -36a176 18 0 1 1 352 0v72a176 18 0 0 1 -352 0ZM-176 -36a176 18 0 0 0 352 0" fill="#e5f0ff" stroke="#3971af"/></g><text y="4" font-size="22">Değişiklikleri kaydet</text><text y="30" font-size="20">Optimistic Lock / @Version</text></g>
+<g transform="translate(400 1484)"><g stroke-width="2.5"><path d="M0 -69L188 0 0 69 -188 0Z" fill="#fff2cb" stroke="#bd8415"/></g><text y="8" font-size="20">Sürüm çakıştı mı?</text></g>
+<g transform="translate(200 1670)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#ffeae4" stroke="#b34520"/></g><text y="-5" font-size="22">409 · İşlemi geri al</text><text y="21" font-size="22">10008</text></g>
+<g transform="translate(600 1670)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#d8f5ec" stroke="#087568"/></g><text y="8" font-size="22">200 · Güncel detay</text></g>
+<g transform="translate(1200 740)"><g stroke-width="2.5"><path d="M-176 -36a176 18 0 1 1 352 0v72a176 18 0 0 1 -352 0ZM-176 -36a176 18 0 0 0 352 0" fill="#e5f0ff" stroke="#3971af"/></g><text y="4" font-size="22">Aynı ID ile CANCELLED</text><text y="30" font-size="22">kaydı ara</text></g>
+<g transform="translate(1200 926)"><g stroke-width="2.5"><path d="M0 -69L188 0 0 69 -188 0Z" fill="#fff2cb" stroke="#bd8415"/></g><text y="8" font-size="20">Kayıt bulundu mu?</text></g>
+<g transform="translate(1000 1112)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#ffeae4" stroke="#b34520"/></g><text y="-5" font-size="22">409 · İptal edilmiş</text><text y="21" font-size="22">10002</text></g>
+<g transform="translate(1400 1112)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#ffeae4" stroke="#b34520"/></g><text y="-5" font-size="22">404 · Kayıt yok</text><text y="21" font-size="22">10001</text></g>
+</g>
+<g transform="translate(0 5986)"><title>Reçete iptali</title><rect x="15" y="8" width="1570" height="1586" rx="20" fill="#fff"/><text x="60" y="62" text-anchor="start" font-size="33">05   Reçete iptali</text><text x="1540" y="60" text-anchor="end" fill="#166582">cancelPrescription</text>
+<path d="M800 224V314" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M800 422V485" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M612 554H600V671" fill="none" stroke="#00685f" stroke-width="3" marker-end="url(#tip)"/>
+<text x="554" y="541" fill="#00685f">Evet</text>
+<path d="M788 740H1000V884" fill="none" stroke="#00685f" stroke-width="3" marker-end="url(#tip)"/>
+<text x="1046" y="727" fill="#00685f">Evet</text>
+<path d="M412 740H400V882" fill="none" stroke="#9c4320" stroke-width="3" marker-end="url(#tip)"/>
+<text x="354" y="727" fill="#9c4320">Hayır</text>
+<path d="M400 970V1058" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M400 1166V1229" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M212 1298H200V1442" fill="none" stroke="#00685f" stroke-width="3" marker-end="url(#tip)"/>
+<text x="154" y="1285" fill="#00685f">Evet</text>
+<path d="M588 1298H600V1442" fill="none" stroke="#9c4320" stroke-width="3" marker-end="url(#tip)"/>
+<text x="646" y="1285" fill="#9c4320">Hayır</text>
+<path d="M988 554H1200V698" fill="none" stroke="#9c4320" stroke-width="3" marker-end="url(#tip)"/>
+<text x="1246" y="541" fill="#9c4320">Hayır</text>
+<g transform="translate(800 182)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#d8f5ec" stroke="#087568"/></g><text y="-5" font-size="22">PATCH /api/prescriptions/</text><text y="21" font-size="22">{id}/cancel</text></g>
+<g transform="translate(800 368)"><g stroke-width="2.5"><path d="M-176 -36a176 18 0 1 1 352 0v72a176 18 0 0 1 -352 0ZM-176 -36a176 18 0 0 0 352 0" fill="#e5f0ff" stroke="#3971af"/></g><text y="4" font-size="22">Durum filtresi olmadan</text><text y="30" font-size="22">ID ile ara</text></g>
+<g transform="translate(800 554)"><g stroke-width="2.5"><path d="M0 -69L188 0 0 69 -188 0Z" fill="#fff2cb" stroke="#bd8415"/></g><text y="8" font-size="20">Kayıt bulundu mu?</text></g>
+<g transform="translate(600 740)"><g stroke-width="2.5"><path d="M0 -69L188 0 0 69 -188 0Z" fill="#fff2cb" stroke="#bd8415"/></g><text y="8" font-size="20">Zaten iptal mi?</text></g>
+<g transform="translate(1000 926)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#d8f5ec" stroke="#087568"/></g><text y="8" font-size="22">204 · Değişiklik yok</text></g>
+<g transform="translate(400 926)"><g stroke-width="2.5"><rect x="-176" y="-44" width="352" height="88" fill="#eff4fa" stroke="#5b748d"/></g><text y="-5" font-size="22">Durumu CANCELLED yap</text><text y="21" font-size="22">Bağlantıları koru</text></g>
+<g transform="translate(400 1112)"><g stroke-width="2.5"><path d="M-176 -36a176 18 0 1 1 352 0v72a176 18 0 0 1 -352 0ZM-176 -36a176 18 0 0 0 352 0" fill="#e5f0ff" stroke="#3971af"/></g><text y="4" font-size="22">Sürümü denetle ve</text><text y="30" font-size="22">durumu kaydet</text></g>
+<g transform="translate(400 1298)"><g stroke-width="2.5"><path d="M0 -69L188 0 0 69 -188 0Z" fill="#fff2cb" stroke="#bd8415"/></g><text y="8" font-size="20">Sürüm çakıştı mı?</text></g>
+<g transform="translate(200 1484)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#ffeae4" stroke="#b34520"/></g><text y="-5" font-size="22">409 · İşlemi geri al</text><text y="21" font-size="22">10008</text></g>
+<g transform="translate(600 1484)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#d8f5ec" stroke="#087568"/></g><text y="8" font-size="22">204 · İptal edildi</text></g>
+<g transform="translate(1200 740)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#ffeae4" stroke="#b34520"/></g><text y="-5" font-size="22">404 · Kayıt yok</text><text y="21" font-size="22">10001</text></g>
+</g>
+<g transform="translate(0 7588)"><title>İşlem kaydı ve hatalar</title><rect x="15" y="8" width="1570" height="1958" rx="20" fill="#fff"/><text x="60" y="62" text-anchor="start" font-size="33">06   İşlem kaydı ve hatalar</text><text x="1540" y="60" text-anchor="end" fill="#166582">@LogOperation · CREATE / UPDATE / CANCEL</text>
+<path d="M800 224V324" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M800 412V485" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M612 554H400V696" fill="none" stroke="#00685f" stroke-width="3" marker-end="url(#tip)"/>
+<text x="354" y="541" fill="#00685f">Evet</text>
+<path d="M988 554H1200V696" fill="none" stroke="#9c4320" stroke-width="3" marker-end="url(#tip)"/>
+<text x="1246" y="541" fill="#9c4320">Hayır</text>
+<path d="M400 784V926H624" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M1200 784V926H976" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M800 980V1043" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M612 1112H400V1254" fill="none" stroke="#00685f" stroke-width="3" marker-end="url(#tip)"/>
+<text x="354" y="1099" fill="#00685f">Evet</text>
+<path d="M988 1112H1200V1254" fill="none" stroke="#9c4320" stroke-width="3" marker-end="url(#tip)"/>
+<text x="1246" y="1099" fill="#9c4320">Hayır</text>
+<path d="M400 1342V1484H612" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M1200 1342V1484H988" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M612 1484H400V1626" fill="none" stroke="#00685f" stroke-width="3" marker-end="url(#tip)"/>
+<text x="354" y="1471" fill="#00685f">Evet</text>
+<path d="M400 1714V1814" fill="none" stroke="#475e79" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M988 1484H1200V1628" fill="none" stroke="#9c4320" stroke-width="3" marker-end="url(#tip)"/>
+<text x="1246" y="1471" fill="#9c4320">Hayır</text>
+<g transform="translate(800 182)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#d8f5ec" stroke="#087568"/></g><text y="8" font-size="22">Aspect çağrıyı yakalar</text></g>
+<g transform="translate(800 368)"><g stroke-width="2.5"><rect x="-176" y="-44" width="352" height="88" fill="#eff4fa" stroke="#5b748d"/></g><text y="-5" font-size="22">proceed() bir kez çalışır</text><text y="21" font-size="22">Servis transaction açar</text></g>
+<g transform="translate(800 554)"><g stroke-width="2.5"><path d="M0 -69L188 0 0 69 -188 0Z" fill="#fff2cb" stroke="#bd8415"/></g><text y="-5" font-size="20">İşlem başarıyla</text><text y="21" font-size="20">commit oldu mu?</text></g>
+<g transform="translate(400 740)"><g stroke-width="2.5"><rect x="-176" y="-44" width="352" height="88" fill="#eff4fa" stroke="#5b748d"/></g><text y="8" font-size="22">SUCCESS · Sonucu koru</text></g>
+<g transform="translate(1200 740)"><g stroke-width="2.5"><rect x="-176" y="-44" width="352" height="88" fill="#eff4fa" stroke="#5b748d"/></g><text y="-5" font-size="22">FAIL · Rollback veya</text><text y="21" font-size="22">commit hatasını koru</text></g>
+<g transform="translate(800 926)"><g stroke-width="2.5"><path d="M-176 -36a176 18 0 1 1 352 0v72a176 18 0 0 1 -352 0ZM-176 -36a176 18 0 0 0 352 0" fill="#e5f0ff" stroke="#3971af"/></g><text y="4" font-size="22">Logger · REQUIRES_NEW</text><text y="30" font-size="22">Sonucu ayrı işlemde yaz</text></g>
+<g transform="translate(800 1112)"><g stroke-width="2.5"><path d="M0 -69L188 0 0 69 -188 0Z" fill="#fff2cb" stroke="#bd8415"/></g><text y="8" font-size="20">Log yazıldı mı?</text></g>
+<g transform="translate(400 1298)"><g stroke-width="2.5"><rect x="-176" y="-44" width="352" height="88" fill="#eff4fa" stroke="#5b748d"/></g><text y="8" font-size="22">Asıl sonucu koru</text></g>
+<g transform="translate(1200 1298)"><g stroke-width="2.5"><rect x="-176" y="-44" width="352" height="88" fill="#eff4fa" stroke="#5b748d"/></g><text y="-5" font-size="22">Güvenli WARN yaz</text><text y="21" font-size="22">Asıl sonucu koru</text></g>
+<g transform="translate(800 1484)"><g stroke-width="2.5"><path d="M0 -69L188 0 0 69 -188 0Z" fill="#fff2cb" stroke="#bd8415"/></g><text y="-5" font-size="20">Servis hatası</text><text y="21" font-size="20">var mı?</text></g>
+<g transform="translate(400 1670)"><g stroke-width="2.5"><rect x="-176" y="-44" width="352" height="88" fill="#eff4fa" stroke="#5b748d"/></g><text y="-5" font-size="22">GlobalExceptionHandler</text><text y="21" font-size="22">Güvenli hata gövdesi üret</text></g>
+<g transform="translate(400 1856)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#d8f5ec" stroke="#087568"/></g><text y="8" font-size="22">HTTP hata yanıtı</text></g>
+<g transform="translate(1200 1670)"><g stroke-width="2.5"><rect x="-182" y="-42" width="364" height="84" rx="42" fill="#d8f5ec" stroke="#087568"/></g><text y="8" font-size="22">Asıl başarı yanıtı</text></g>
+</g>
+</g></svg>
